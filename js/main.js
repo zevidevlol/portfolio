@@ -139,8 +139,25 @@ window.ZEVI = window.ZEVI || {};
     }
 
     const testimonialsSection = document.getElementById("testimonials-section");
-    if (testimonialsSection) {
-      testimonialsSection.hidden = !DATA.process.testimonials || DATA.process.testimonials.length === 0;
+    const testimonialsList = document.getElementById("testimonials-list");
+    if (testimonialsSection && testimonialsList) {
+      const items = DATA.process.testimonials || [];
+      testimonialsSection.hidden = items.length === 0;
+      if (items.length > 0) {
+        testimonialsList.innerHTML = "";
+        for (const item of items) {
+          const card = document.createElement("blockquote");
+          card.className = "testimonial-card";
+          const q = document.createElement("p");
+          q.className = "testimonial-card__quote";
+          q.textContent = `“${item.quote}”`;
+          const meta = document.createElement("footer");
+          meta.className = "testimonial-card__meta mono";
+          meta.textContent = `${item.client} — ${item.context}`;
+          card.append(q, meta);
+          testimonialsList.appendChild(card);
+        }
+      }
     }
   }
 

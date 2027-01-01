@@ -1039,6 +1039,45 @@
   margin-top: 0.75rem;
 }
 
+#testimonials-section {
+  margin-top: clamp(2.5rem, 5vw, 3.75rem);
+}
+
+#testimonials-list {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.25rem;
+}
+
+@media (max-width: 960px) {
+  #testimonials-list {
+    grid-template-columns: 1fr;
+  }
+}
+
+.testimonial-card {
+  background: var(--slab);
+  border: 1px solid var(--line);
+  padding: 1.5rem 1.75rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 1.25rem;
+  clip-path: polygon(14px 0, 100% 0, calc(100% - 14px) 100%, 0 100%);
+}
+
+.testimonial-card__quote {
+  color: var(--chalk);
+  font-size: var(--text-base);
+  line-height: 1.55;
+}
+
+.testimonial-card__meta {
+  color: var(--ash);
+  border-top: 1px solid var(--line);
+  padding-top: 0.75rem;
+}
+
 /* ==========================================================================
    07 CONTACT: THREE DOORS
    ========================================================================== */

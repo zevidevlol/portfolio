@@ -166,6 +166,25 @@ window.ZEVI.DATA = {
       { question: "Do I get the source code?", answer: "Yes—full source code, YAML configs, or static site files are included on delivery." },
       { question: "Do you offer support after delivery?", answer: "Yes, bug fixes for delivered code and setup questions are covered after handoff." },
     ],
-    testimonials: [],
+    testimonials: [
+      {
+        client: "Balaji Motors",
+        context: "Electric E-Rickshaw Online Catalog · balajimotors.ryxer.site",
+        quote:
+          "Zevi built our online electric e-rickshaw catalog cleanly and got it live on balajimotors.ryxer.site without any hassle.",
+      },
+      {
+        client: "MrsPuffy",
+        context: "Minecraft Server Plugin Bundle · Integrated Webstore & Discord Bot",
+        quote:
+          "Everything—from the full server mechanics plugin to the webstore and Discord bot—works together smoothly and was easy to manage.",
+      },
+      {
+        client: "RyxerEverlynx",
+        context: "Everlynx AI · Custom Small LLM (2+ Years Trained)",
+        quote:
+          "Solid work on Everlynx AI—fast, clean, and built right around our trained small LLM model.",
+      },
+    ],
   },
 };
