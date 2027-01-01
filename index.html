@@ -1,0 +1,819 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Zevi — Minecraft Plugins, Server Configuration &amp; Web Development</title>
+  <meta name="description" content="Zevi (Zevi's Hub): freelance developer taking small commissions for Paper/Bukkit Minecraft plugins, server configuration, and static websites.">
+
+  <!-- Open Graph / Social -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Zevi — Plugins, Servers &amp; Sites">
+  <meta property="og:description" content="Freelance developer taking small commissions for Paper/Bukkit Minecraft plugins, server setups, and websites.">
+  <meta property="og:image" content="./assets/logos/og-image.png">
+
+  <!-- Icons -->
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/logos/favicon-32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="./assets/logos/favicon-16.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="./assets/logos/apple-touch-icon.png">
+
+  <!-- Self-hosted Styles -->
+  <link rel="stylesheet" href="./css/tokens.css">
+  <link rel="stylesheet" href="./css/base.css">
+  <link rel="stylesheet" href="./css/sections.css">
+  <link rel="stylesheet" href="./css/responsive.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+  <div class="grain-layer" aria-hidden="true"></div>
+
+  <!-- Top Strip -->
+  <header class="top-strip" aria-label="Status bar">
+    <div class="status-pill">
+      <span class="status-square" aria-hidden="true"></span>
+      <span data-availability>Open for small commissions</span>
+    </div>
+    <div class="top-strip__actions">
+      <a href="#contact" class="btn btn--primary top-strip__discord">Message on Discord</a>
+    </div>
+  </header>
+
+  <!-- Desktop Left Blade Rail -->
+  <aside class="blade-rail" aria-label="Section navigation">
+    <a href="#hero" class="blade-rail__brand" aria-label="Zevi home">
+      <img src="./assets/logos/zevi-horizontal.png" alt="Zevi" width="462" height="179">
+    </a>
+    <nav class="blade-rail__nav" aria-label="Primary sections">
+      <a href="#hero" class="blade-notch is-active">
+        <span class="blade-notch__bar" aria-hidden="true"></span>
+        <span class="blade-notch__num">01</span>
+        <span class="blade-notch__label">Hero</span>
+      </a>
+      <a href="#identity" class="blade-notch">
+        <span class="blade-notch__bar" aria-hidden="true"></span>
+        <span class="blade-notch__num">02</span>
+        <span class="blade-notch__label">Identity</span>
+      </a>
+      <a href="#services" class="blade-notch">
+        <span class="blade-notch__bar" aria-hidden="true"></span>
+        <span class="blade-notch__num">03</span>
+        <span class="blade-notch__label">Services</span>
+      </a>
+      <a href="#work" class="blade-notch">
+        <span class="blade-notch__bar" aria-hidden="true"></span>
+        <span class="blade-notch__num">04</span>
+        <span class="blade-notch__label">Work</span>
+      </a>
+      <a href="#stack" class="blade-notch">
+        <span class="blade-notch__bar" aria-hidden="true"></span>
+        <span class="blade-notch__num">05</span>
+        <span class="blade-notch__label">Stack</span>
+      </a>
+      <a href="#process" class="blade-notch">
+        <span class="blade-notch__bar" aria-hidden="true"></span>
+        <span class="blade-notch__num">06</span>
+        <span class="blade-notch__label">Process</span>
+      </a>
+      <a href="#contact" class="blade-notch">
+        <span class="blade-notch__bar" aria-hidden="true"></span>
+        <span class="blade-notch__num">07</span>
+        <span class="blade-notch__label">Contact</span>
+      </a>
+    </nav>
+    <span class="mono" aria-hidden="true">Z'</span>
+  </aside>
+
+  <!-- Right Edge Progress Crack -->
+  <div class="progress-crack" aria-hidden="true">
+    <svg viewBox="0 0 14 400" preserveAspectRatio="none">
+      <path d="M7 0 L9 65 L4 115 L10 175 L6 240 L11 310 L5 360 L8 400" fill="none" stroke="#2c2c2a" stroke-width="1.5" />
+    </svg>
+  </div>
+
+  <!-- Mobile Bottom Dock (<900px) -->
+  <div class="bottom-dock">
+    <button type="button" class="bottom-dock__trigger" aria-haspopup="dialog" aria-controls="mobile-menu">
+      <span class="bottom-dock__current">
+        <span class="bottom-dock__num" data-dock-num>01</span>
+        <span data-dock-name>Hero</span>
+      </span>
+      <span>MENU +</span>
+    </button>
+  </div>
+
+  <!-- Mobile 7-Slab Menu Dialog -->
+  <dialog id="mobile-menu" class="mobile-menu" aria-label="Section menu">
+    <div class="mobile-menu__head">
+      <img src="./assets/logos/zevi-horizontal.png" alt="Zevi" width="462" height="179" style="width:110px;height:auto;">
+      <button type="button" class="btn btn--ghost" data-mobile-close>Close</button>
+    </div>
+    <ul class="mobile-menu__list">
+      <li><a class="mobile-menu__link" href="#hero"><span>Hero</span><span class="mono">01</span></a></li>
+      <li><a class="mobile-menu__link" href="#identity"><span>Identity</span><span class="mono">02</span></a></li>
+      <li><a class="mobile-menu__link" href="#services"><span>Services</span><span class="mono">03</span></a></li>
+      <li><a class="mobile-menu__link" href="#work"><span>Work</span><span class="mono">04</span></a></li>
+      <li><a class="mobile-menu__link" href="#stack"><span>Stack</span><span class="mono">05</span></a></li>
+      <li><a class="mobile-menu__link" href="#process"><span>Process</span><span class="mono">06</span></a></li>
+      <li><a class="mobile-menu__link" href="#contact"><span>Contact</span><span class="mono">07</span></a></li>
+    </ul>
+  </dialog>
+
+  <main id="main-content" class="site-main">
+    <!-- 01 HERO: THE MONOLITH -->
+    <section id="hero" class="section hero" data-section-num="01" data-section-name="Hero">
+      <div class="section-inner">
+        <div class="section-head">
+          <span>Zevi — The Monolith</span>
+          <span class="section-head__num">01</span>
+        </div>
+
+        <div class="hero__stage">
+          <div class="hero__monolith" aria-hidden="true">ZEVI</div>
+          <div class="hero__mark-wrap">
+            <svg class="hero__cracks" viewBox="0 0 360 400" aria-hidden="true">
+              <path class="hero__crack-path" d="M22 40 L78 92 L65 130" fill="none" stroke="#2c2c2a" stroke-width="1.2" />
+              <path class="hero__crack-path" d="M295 270 L250 310 L265 352" fill="none" stroke="#2c2c2a" stroke-width="1.2" />
+            </svg>
+            <div class="hero__split-box">
+              <img
+                class="hero__logo hero__logo--top"
+                src="./assets/logos/zevi-stacked.png"
+                alt="Zevi stacked mark"
+                width="337"
+                height="374"
+                fetchpriority="high"
+              >
+              <img
+                class="hero__logo hero__logo--bot"
+                src="./assets/logos/zevi-stacked.png"
+                alt=""
+                aria-hidden="true"
+                width="337"
+                height="374"
+                fetchpriority="high"
+              >
+              <span class="hero__slash-beam" aria-hidden="true"></span>
+              <span class="hero__drip" aria-hidden="true"></span>
+            </div>
+          </div>
+        </div>
+
+        <div class="grid-12 hero__bottom">
+          <div class="hero__copy">
+            <h1 class="display hero__title">Plugins, servers and sites. Cut to fit.</h1>
+            <p class="hero__sub">I’m Zevi, a freelancer taking small commissions.</p>
+            <div class="hero__cta">
+              <a href="#work" class="btn btn--primary">See the work</a>
+              <a href="#contact" class="btn btn--ghost">Start a commission</a>
+            </div>
+          </div>
+
+          <aside class="hero__meta" aria-label="Quick info">
+            <div class="meta-row">
+              <span class="mono meta-row__label">Roles</span>
+              <span class="meta-row__value">Paper/Bukkit Plugins · Server Config · Static Web</span>
+            </div>
+            <div class="meta-row">
+              <span class="mono meta-row__label">Channels</span>
+              <span class="meta-row__value">Discord (primary) · GitHub</span>
+            </div>
+            <div class="meta-row">
+              <span class="mono meta-row__label">Local Time</span>
+              <span class="meta-row__value" data-local-time>--:--</span>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- 02 IDENTITY: THE DOSSIER -->
+    <section id="identity" class="section dossier" data-section-num="02" data-section-name="Identity">
+      <div class="section-inner">
+        <div class="section-head">
+          <span>Identity — The Dossier</span>
+          <span class="section-head__num">02</span>
+        </div>
+
+        <div class="dossier__wrap">
+          <div class="dossier__slab">
+            <svg class="dossier__slab-cracks" viewBox="0 0 220 140" aria-hidden="true">
+              <path d="M180 0 L155 42 L172 68 L138 104" fill="none" stroke="#0b0b0b" stroke-width="1.5" />
+              <path d="M220 28 L188 52" fill="none" stroke="#0b0b0b" stroke-width="1" />
+            </svg>
+            <h2 class="sr-only">About Zevi</h2>
+            <p class="dossier__bio">
+              I build Minecraft plugins, configure servers and make websites. I work freelance, mostly on small commissions, so you talk directly to the person writing the code.
+            </p>
+          </div>
+          <img
+            class="dossier__badge"
+            src="./assets/logos/zevi-badge.png"
+            alt="Zevi circular seal"
+            width="390"
+            height="390"
+            decoding="async"
+          >
+        </div>
+
+        <div class="fact-strips">
+          <div class="fact-strip">
+            <span class="mono fact-strip__label">What I do</span>
+            <span class="fact-strip__val">Custom Paper/Bukkit plugins, structured server setups, and dependency-free static websites.</span>
+          </div>
+          <div class="fact-strip fact-strip--offset">
+            <span class="mono fact-strip__label">What I use</span>
+            <span class="fact-strip__val">Java, Paper, Bukkit, Maven, YAML, HTML, CSS, and vanilla JavaScript.</span>
+          </div>
+          <div class="fact-strip">
+            <span class="mono fact-strip__label">How to reach me</span>
+            <span class="fact-strip__val">Message on Discord using the brief builder below — no middlemen, direct scope &amp; build.</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 03 SERVICES: THE FORGE -->
+    <section id="services" class="section forge" data-section-num="03" data-section-name="Services">
+      <div class="section-inner">
+        <div class="section-head">
+          <span>Services — The Forge</span>
+          <span class="section-head__num">03</span>
+        </div>
+        <h2 class="sr-only">Services offered</h2>
+
+        <div class="forge__list">
+          <!-- 01 -->
+          <article class="forge-blade" data-service-id="plugins" data-open="true">
+            <button type="button" class="forge-blade__trigger" aria-expanded="true" aria-controls="svc-panel-plugins">
+              <span class="forge-blade__left">
+                <span class="forge-blade__num">01</span>
+                <span class="forge-blade__title">Custom Minecraft plugins (Paper &amp; Bukkit)</span>
+              </span>
+              <span class="forge-blade__state">− CLOSE</span>
+            </button>
+            <div id="svc-panel-plugins" class="forge-blade__panel">
+              <svg class="forge-blade__glyph" viewBox="0 0 64 64" aria-hidden="true">
+                <polygon points="32,6 56,19 56,45 32,58 8,45 8,19" fill="none" stroke="currentColor" stroke-width="2" />
+                <polyline points="8,19 32,32 56,19" fill="none" stroke="currentColor" stroke-width="2" />
+                <line x1="32" y1="32" x2="32" y2="58" stroke="currentColor" stroke-width="2" />
+              </svg>
+              <div>
+                <p class="forge-blade__desc">Purpose-built Java plugins for Paper and Bukkit servers—clean commands, modular mechanics, and config-driven tuning without bloat.</p>
+                <div class="forge-blade__cols">
+                  <div>
+                    <h3 class="mono forge-list-title">You get</h3>
+                    <ul class="forge-list-items">
+                      <li>Compiled plugin JAR tested on your target Paper/Bukkit version</li>
+                      <li>Readable YAML configuration and permission nodes</li>
+                      <li>Full source code</li>
+                    </ul>
+                  </div>
+                  <div>
+                    <h3 class="mono forge-list-title">I need from you</h3>
+                    <ul class="forge-list-items">
+                      <li>Target Minecraft &amp; Paper/Bukkit version</li>
+                      <li>Clear rundown of mechanics, commands, and permissions</li>
+                      <li>Any existing plugins it needs to hook into or avoid</li>
+                    </ul>
+                  </div>
+                </div>
+                <div class="forge-blade__foot">
+                  <span class="forge-blade__price" data-service-price="plugins">Price: quoted per scope</span>
+                  <button type="button" class="btn btn--primary" data-copy-service-brief>Copy commission brief</button>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- 02 -->
+          <article class="forge-blade" data-service-id="server-setup" data-open="false">
+            <button type="button" class="forge-blade__trigger" aria-expanded="false" aria-controls="svc-panel-server">
+              <span class="forge-blade__left">
+                <span class="forge-blade__num">02</span>
+                <span class="forge-blade__title">Server setup and configuration</span>
+              </span>
+              <span class="forge-blade__state">+ OPEN</span>
+            </button>
+            <div id="svc-panel-server" class="forge-blade__panel" hidden>
+              <svg class="forge-blade__glyph" viewBox="0 0 64 64" aria-hidden="true">
+                <line x1="10" y1="18" x2="54" y2="18" stroke="currentColor" stroke-width="2" />
+                <line x1="10" y1="32" x2="46" y2="32" stroke="currentColor" stroke-width="2" />
+                <line x1="10" y1="46" x2="54" y2="46" stroke="currentColor" stroke-width="2" />
+                <rect x="40" y="14" width="8" height="8" fill="currentColor" />
+                <rect x="18" y="28" width="8" height="8" fill="currentColor" />
+                <rect x="34" y="42" width="8" height="8" fill="currentColor" />
+              </svg>
+              <div>
+                <p class="forge-blade__desc">Structured Paper server setups, permission trees, plugin configs, and gameplay tuning ready for players.</p>
+                <div class="forge-blade__cols">
+                  <div>
+                    <h3 class="mono forge-list-title">You get</h3>
+                    <ul class="forge-list-items">
+                      <li>Configured server files and clean YAML/MiniMessage formatting</li>
+                      <li>Permission groups and rank structure</li>
+                      <li>Notes on what was changed and where to edit values</li>
+                    </ul>
+                  </div>
+                  <div>
+                    <h3 class="mono forge-list-title">I need from you</h3>
+                    <ul class="forge-list-items">
+                      <li>Server gamemode and target player flow</li>
+                      <li>List of plugins you want included</li>
+                      <li>Hosting details or staging access if needed</li>
+                    </ul>
+                  </div>
+                </div>
+                <div class="forge-blade__foot">
+                  <span class="forge-blade__price" data-service-price="server-setup">Price: quoted per scope</span>
+                  <button type="button" class="btn btn--primary" data-copy-service-brief>Copy commission brief</button>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- 03 -->
+          <article class="forge-blade" data-service-id="websites" data-open="false">
+            <button type="button" class="forge-blade__trigger" aria-expanded="false" aria-controls="svc-panel-web">
+              <span class="forge-blade__left">
+                <span class="forge-blade__num">03</span>
+                <span class="forge-blade__title">Websites in HTML, CSS and JS</span>
+              </span>
+              <span class="forge-blade__state">+ OPEN</span>
+            </button>
+            <div id="svc-panel-web" class="forge-blade__panel" hidden>
+              <svg class="forge-blade__glyph" viewBox="0 0 64 64" aria-hidden="true">
+                <rect x="8" y="12" width="48" height="40" fill="none" stroke="currentColor" stroke-width="2" />
+                <line x1="8" y1="22" x2="56" y2="22" stroke="currentColor" stroke-width="2" />
+                <line x1="16" y1="32" x2="36" y2="32" stroke="currentColor" stroke-width="2" />
+                <line x1="16" y1="40" x2="48" y2="40" stroke="currentColor" stroke-width="2" />
+              </svg>
+              <div>
+                <p class="forge-blade__desc">Fast, responsive static sites and server landing pages written directly in HTML, CSS, and vanilla JavaScript.</p>
+                <div class="forge-blade__cols">
+                  <div>
+                    <h3 class="mono forge-list-title">You get</h3>
+                    <ul class="forge-list-items">
+                      <li>Responsive pages tested across phone, tablet, and desktop</li>
+                      <li>Clean, dependency-free source files ready for GitHub Pages</li>
+                      <li>Basic SEO and Open Graph metadata</li>
+                    </ul>
+                  </div>
+                  <div>
+                    <h3 class="mono forge-list-title">I need from you</h3>
+                    <ul class="forge-list-items">
+                      <li>Pages/sections you need and any existing copy or logos</li>
+                      <li>Links to include (Discord, store, GitHub, etc.)</li>
+                      <li>Any visual direction or colour constraints</li>
+                    </ul>
+                  </div>
+                </div>
+                <div class="forge-blade__foot">
+                  <span class="forge-blade__price" data-service-price="websites">Price: quoted per scope</span>
+                  <button type="button" class="btn btn--primary" data-copy-service-brief>Copy commission brief</button>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- 04 -->
+          <article class="forge-blade" data-service-id="fixes" data-open="false">
+            <button type="button" class="forge-blade__trigger" aria-expanded="false" aria-controls="svc-panel-fixes">
+              <span class="forge-blade__left">
+                <span class="forge-blade__num">04</span>
+                <span class="forge-blade__title">Fixes and debugging</span>
+              </span>
+              <span class="forge-blade__state">+ OPEN</span>
+            </button>
+            <div id="svc-panel-fixes" class="forge-blade__panel" hidden>
+              <svg class="forge-blade__glyph" viewBox="0 0 64 64" aria-hidden="true">
+                <path d="M16 10 L28 24 L20 36 L34 54" fill="none" stroke="currentColor" stroke-width="2" stroke-dasharray="4 3" />
+                <line x1="12" y1="32" x2="52" y2="32" stroke="currentColor" stroke-width="2.5" />
+              </svg>
+              <div>
+                <p class="forge-blade__desc">Tracking down console errors, broken configs, plugin conflicts, or layout bugs in existing codebases.</p>
+                <div class="forge-blade__cols">
+                  <div>
+                    <h3 class="mono forge-list-title">You get</h3>
+                    <ul class="forge-list-items">
+                      <li>Root-cause diagnosis of the issue</li>
+                      <li>Tested patch or updated configuration</li>
+                      <li>Short summary of what broke and how it was fixed</li>
+                    </ul>
+                  </div>
+                  <div>
+                    <h3 class="mono forge-list-title">I need from you</h3>
+                    <ul class="forge-list-items">
+                      <li>Full error logs / stack traces or reproduction steps</li>
+                      <li>Server/browser versions and relevant source or config files</li>
+                    </ul>
+                  </div>
+                </div>
+                <div class="forge-blade__foot">
+                  <span class="forge-blade__price" data-service-price="fixes">Price: quoted per scope</span>
+                  <button type="button" class="btn btn--primary" data-copy-service-brief>Copy commission brief</button>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 04 WORK: THE FRACTURE WALL -->
+    <section id="work" class="section work" data-section-num="04" data-section-name="Work">
+      <div class="section-inner">
+        <div class="section-head">
+          <span>Work — The Fracture Wall</span>
+          <span class="section-head__num">04</span>
+        </div>
+        <h2 class="sr-only">Selected projects</h2>
+
+        <div class="work__bg-word" aria-hidden="true">WORK</div>
+
+        <div class="work-track">
+          <!-- PetBloom -->
+          <article class="shard">
+            <div>
+              <div class="shard__cover">
+                <span class="mono" style="color:var(--ash)">Illustrative — 4-Zone Scaling</span>
+                <svg class="shard__diagram" viewBox="0 0 260 88" role="img" aria-label="Illustrative four-zone geometric scaling diagram">
+                  <line x1="12" y1="74" x2="248" y2="74" stroke="#2c2c2a" stroke-width="1" />
+                  <polyline points="20,68 78,60 138,44 198,22 244,10" fill="none" stroke="#e7e6e3" stroke-width="2" />
+                  <rect x="18" y="65" width="6" height="6" fill="#e7e6e3" />
+                  <rect x="76" y="57" width="6" height="6" fill="#e7e6e3" />
+                  <rect x="135" y="41" width="6" height="6" fill="#e7e6e3" />
+                  <rect x="195" y="19" width="6" height="6" fill="#e7e6e3" />
+                  <text x="16" y="84" fill="#8a8986" font-family="monospace" font-size="8">Z1</text>
+                  <text x="74" y="84" fill="#8a8986" font-family="monospace" font-size="8">Z2</text>
+                  <text x="133" y="84" fill="#8a8986" font-family="monospace" font-size="8">Z3</text>
+                  <text x="193" y="84" fill="#8a8986" font-family="monospace" font-size="8">Z4</text>
+                </svg>
+              </div>
+              <div class="shard__meta">
+                <span class="tag tag--chalk">In development</span>
+                <span class="tag">Paper / Bukkit</span>
+              </div>
+              <h3 class="shard__title">PetBloom</h3>
+              <p class="shard__summary">Modular Java pet plugin built with Maven: four-zone mob progression with geometric health/reward scaling, item lore stats, and unified legacy + MiniMessage handling.</p>
+            </div>
+            <div class="shard__actions">
+              <span class="mono" style="color:var(--ash)">Java · Maven</span>
+              <button type="button" class="btn btn--ghost" data-open-case="petbloom">Open case file</button>
+            </div>
+          </article>
+
+          <!-- Everlynx AI -->
+          <article class="shard">
+            <div>
+              <div class="shard__cover">
+                <span class="mono" style="color:var(--ash)">Small LLM — 2+ Yrs Training</span>
+                <span class="shard__cover-title">Everlynx AI</span>
+              </div>
+              <div class="shard__meta">
+                <span class="tag tag--chalk">Released</span>
+                <span class="tag">Small LLM</span>
+              </div>
+              <h3 class="shard__title">Everlynx AI</h3>
+              <p class="shard__summary">Powered by a custom small LLM model trained for over 2 years—built for fast, focused inference without external AI APIs.</p>
+            </div>
+            <div class="shard__actions">
+              <span class="mono" style="color:var(--ash)">Small LLM · Web</span>
+              <button type="button" class="btn btn--ghost" data-open-case="everlynx-ai">Open case file</button>
+            </div>
+          </article>
+
+          <!-- String Client -->
+          <article class="shard">
+            <div>
+              <div class="shard__cover">
+                <span class="mono" style="color:var(--ash)">Typographic Cover</span>
+                <span class="shard__cover-title">String Client</span>
+              </div>
+              <div class="shard__meta">
+                <span class="tag">Concept</span>
+                <span class="tag">Web Spec</span>
+              </div>
+              <h3 class="shard__title">String Client</h3>
+              <p class="shard__summary">Dark monochrome Minecraft client website spec with feature breakdowns, release changelogs, and versioned download tracking.</p>
+            </div>
+            <div class="shard__actions">
+              <span class="mono" style="color:var(--ash)">HTML · CSS · JS</span>
+              <button type="button" class="btn btn--ghost" data-open-case="string-client">Open case file</button>
+            </div>
+          </article>
+
+          <!-- CTA Shard -->
+          <article class="shard shard--cta">
+            <span class="mono">Next slot</span>
+            <h3 class="shard__title">Your project goes here</h3>
+            <p class="shard__summary">Need a custom Paper plugin, server config, or clean static site? Send a brief.</p>
+            <a href="#contact" class="btn btn--ghost">Start a commission</a>
+          </article>
+        </div>
+      </div>
+
+      <!-- Case File Dialog -->
+      <dialog id="case-dialog" class="case-dialog" aria-labelledby="case-dialog-title">
+        <div class="case-dialog__head">
+          <div>
+            <div class="shard__meta">
+              <span class="tag tag--chalk" data-case-status>Status</span>
+              <span class="tag" data-case-type>Type</span>
+            </div>
+            <h2 id="case-dialog-title" class="display" style="font-size:var(--text-2xl)" data-case-title>Project</h2>
+          </div>
+          <button type="button" class="btn btn--ghost" data-case-close>Close</button>
+        </div>
+        <div class="case-dialog__body">
+          <div class="case-dialog__block">
+            <h3>Problem</h3>
+            <p data-case-problem></p>
+          </div>
+          <div class="case-dialog__block">
+            <h3>What I built</h3>
+            <p data-case-built></p>
+          </div>
+          <div class="case-dialog__block">
+            <h3>Technical notes</h3>
+            <p data-case-notes></p>
+          </div>
+          <div class="shard__meta" data-case-tags></div>
+          <div class="hero__cta" data-case-links></div>
+        </div>
+      </dialog>
+    </section>
+
+    <!-- 05 STACK: THE ORBIT -->
+    <section id="stack" class="section stack" data-section-num="05" data-section-name="Stack">
+      <div class="section-inner">
+        <div class="section-head">
+          <span>Stack — The Orbit</span>
+          <span class="section-head__num">05</span>
+        </div>
+        <h2 class="sr-only">Tools and technologies</h2>
+
+        <div class="orbit-layout">
+          <div>
+            <!-- Desktop / Tablet Orbit -->
+            <div class="orbit-stage">
+              <svg class="orbit-ring orbit-ring--outer" viewBox="0 0 400 400" aria-hidden="true">
+                <circle cx="200" cy="200" r="192" fill="none" stroke="#2c2c2a" stroke-width="1.5" stroke-dasharray="560 44 560 44" transform="rotate(-25 200 200)" />
+              </svg>
+              <svg class="orbit-ring orbit-ring--inner" viewBox="0 0 300 300" aria-hidden="true">
+                <circle cx="150" cy="150" r="142" fill="none" stroke="#8a8986" stroke-width="1" stroke-dasharray="410 36 410 36" transform="rotate(155 150 150)" />
+              </svg>
+              <img
+                class="orbit-centre"
+                src="./assets/logos/hub-ring.png"
+                alt="Zevi's Hub ring mark"
+                width="396"
+                height="389"
+                decoding="async"
+              >
+              <div class="orbit-nodes">
+                <button type="button" class="orbit-node" data-stack-item="Java" data-idx="0" aria-pressed="true">Java</button>
+                <button type="button" class="orbit-node" data-stack-item="Paper" data-idx="1" aria-pressed="false">Paper</button>
+                <button type="button" class="orbit-node" data-stack-item="Bukkit" data-idx="2" aria-pressed="false">Bukkit</button>
+                <button type="button" class="orbit-node" data-stack-item="Maven" data-idx="3" aria-pressed="false">Maven</button>
+                <button type="button" class="orbit-node" data-stack-item="HTML" data-idx="4" aria-pressed="false">HTML</button>
+                <button type="button" class="orbit-node" data-stack-item="CSS" data-idx="5" aria-pressed="false">CSS</button>
+                <button type="button" class="orbit-node" data-stack-item="JavaScript" data-idx="6" aria-pressed="false">JavaScript</button>
+                <button type="button" class="orbit-node" data-stack-item="YAML" data-idx="7" aria-pressed="false">YAML</button>
+              </div>
+            </div>
+
+            <!-- Phone Slanted Bands (<600px) -->
+            <div class="stack-marquee" aria-label="Stack selector">
+              <div class="stack-marquee__band">
+                <button type="button" class="tag tag--chalk" data-stack-item="Java" aria-pressed="true">Java</button>
+                <button type="button" class="tag" data-stack-item="Paper" aria-pressed="false">Paper</button>
+                <button type="button" class="tag" data-stack-item="Bukkit" aria-pressed="false">Bukkit</button>
+                <button type="button" class="tag" data-stack-item="Maven" aria-pressed="false">Maven</button>
+              </div>
+              <div class="stack-marquee__band">
+                <button type="button" class="tag" data-stack-item="HTML" aria-pressed="false">HTML</button>
+                <button type="button" class="tag" data-stack-item="CSS" aria-pressed="false">CSS</button>
+                <button type="button" class="tag" data-stack-item="JavaScript" aria-pressed="false">JavaScript</button>
+                <button type="button" class="tag" data-stack-item="YAML" aria-pressed="false">YAML</button>
+              </div>
+            </div>
+          </div>
+
+          <aside class="stack-detail" aria-live="polite">
+            <span class="mono" style="color:var(--ash)">Selected tool</span>
+            <h3 class="display stack-detail__name" data-stack-name>Java</h3>
+            <p data-stack-usage>Core language for custom Paper and Bukkit plugins, modular mechanics, and data handling.</p>
+            <div>
+              <span class="mono" style="color:var(--ash);display:block;margin-bottom:0.5rem;">Used in</span>
+              <div class="shard__meta" data-stack-projects>
+                <span class="tag">PetBloom</span>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- 06 PROCESS: THE CUT LINE -->
+    <section id="process" class="section process" data-section-num="06" data-section-name="Process">
+      <div class="section-inner">
+        <div class="section-head">
+          <span>Process — The Cut Line</span>
+          <span class="section-head__num">06</span>
+        </div>
+        <h2 class="sr-only">Commission workflow</h2>
+
+        <div class="process-wrap">
+          <svg class="process-cutline" viewBox="0 0 1000 28" preserveAspectRatio="none" aria-hidden="true">
+            <path class="process-cutline__path" d="M0 14 L200 14 L218 4 L232 24 L420 14 L620 14 L638 4 L652 24 L840 14 L1000 14" fill="none" stroke="#e7e6e3" stroke-width="1.5" />
+          </svg>
+          <div class="process-stations">
+          <article class="station">
+            <span class="station__num">01</span>
+            <h3 class="station__title">Message</h3>
+            <p class="station__desc">Send your idea and server/site context on Discord. You share the goal, target version, and any must-have constraints.</p>
+          </article>
+          <article class="station">
+            <span class="station__num">02</span>
+            <h3 class="station__title">Scope</h3>
+            <p class="station__desc">We lock down exact features, commands, and edge cases before code starts. You confirm the feature list so nothing is ambiguous.</p>
+          </article>
+          <article class="station">
+            <span class="station__num">03</span>
+            <h3 class="station__title">Quote</h3>
+            <p class="station__desc">You get a clear timeline and price for the agreed scope. You approve the terms before any build work begins.</p>
+          </article>
+          <article class="station">
+            <span class="station__num">04</span>
+            <h3 class="station__title">Build</h3>
+            <p class="station__desc">I write and test the plugin, config, or site directly. You review progress builds or previews and flag adjustments.</p>
+          </article>
+          <article class="station">
+            <span class="station__num">05</span>
+            <h3 class="station__title">Deliver</h3>
+            <p class="station__desc">You receive the compiled JAR, config files, or static site with full source. You test it on your target environment.</p>
+          </article>
+          </div>
+        </div>
+
+        <div class="process-policies">
+          <div class="policy-box">
+            <span class="mono" style="color:var(--ash);display:block;margin-bottom:0.4rem;">Payment terms</span>
+            <p data-payment-terms>TODO: Add your payment terms in js/data.js.</p>
+          </div>
+          <div class="policy-box">
+            <span class="mono" style="color:var(--ash);display:block;margin-bottom:0.4rem;">Revision policy</span>
+            <p data-revision-policy>TODO: Add your revision policy in js/data.js.</p>
+          </div>
+        </div>
+
+        <div data-faq-section>
+          <h3 class="mono" style="color:var(--ash);margin-bottom:1rem;">FAQ</h3>
+          <div id="faq-list" class="faq-list"></div>
+        </div>
+
+        <div id="testimonials-section" hidden>
+          <h3 class="mono" style="color:var(--ash);margin-bottom:1rem;">Client notes</h3>
+          <div id="testimonials-list"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 07 CONTACT: THREE DOORS -->
+    <section id="contact" class="section contact" data-section-num="07" data-section-name="Contact">
+      <div class="section-inner">
+        <div class="section-head">
+          <span>Contact — Three Doors</span>
+          <span class="section-head__num">07</span>
+        </div>
+
+        <div class="contact__finale">
+          <div class="contact__drop-wrap">
+            <img
+              class="contact__hub-logo"
+              src="./assets/logos/hub-stacked.png"
+              alt="Zevi's Hub stacked mark"
+              width="464"
+              height="361"
+              decoding="async"
+            >
+            <svg class="contact__dust" viewBox="0 0 320 60" aria-hidden="true">
+              <polygon class="dust-shard" points="30,36 42,30 48,40" fill="#e7e6e3" />
+              <polygon class="dust-shard" points="86,44 96,38 100,48" fill="#8a8986" />
+              <polygon class="dust-shard" points="164,42 178,34 182,46" fill="#e7e6e3" />
+              <polygon class="dust-shard" points="228,38 240,32 244,44" fill="#8a8986" />
+              <polygon class="dust-shard" points="278,44 290,38 292,48" fill="#e7e6e3" />
+            </svg>
+          </div>
+          <h2 class="display contact__headline">Got something to build?</h2>
+        </div>
+
+        <div class="doors">
+          <div class="door door--primary">
+            <div>
+              <span class="mono door__label">01 / Primary</span>
+              <h3 class="door__title">Discord</h3>
+              <p class="mono" style="margin-top:0.5rem;">Direct DM &amp; server invite</p>
+            </div>
+            <div class="door__actions">
+              <a href="https://discord.com/users/1587040996187701279" class="btn btn--ghost" data-discord-profile target="_blank" rel="noopener noreferrer">Open Discord profile ↗</a>
+              <a href="https://discord.gg/8f53nsYXUp" class="btn btn--ghost" data-discord-invite target="_blank" rel="noopener noreferrer">Join server ↗</a>
+            </div>
+          </div>
+
+          <a class="door" data-door-github>
+            <div>
+              <span class="mono door__label" style="color:var(--ash)">02 / Code</span>
+              <h3 class="door__title">GitHub</h3>
+            </div>
+            <span class="mono" style="color:var(--ash)" data-github-status>TODO: add GitHub URL</span>
+          </a>
+
+          <a class="door" data-door-bbb target="_blank" rel="noopener noreferrer" hidden>
+            <div>
+              <span class="mono door__label" style="color:var(--ash)">03 / Marketplace</span>
+              <h3 class="door__title">BuiltByBit</h3>
+            </div>
+            <span class="mono" style="color:var(--ash)">Open profile ↗</span>
+          </a>
+        </div>
+
+        <div class="brief-builder">
+          <form class="brief-form" onsubmit="return false;" aria-label="Commission brief builder">
+            <h3 class="display" style="font-size:var(--text-xl)">Brief Builder</h3>
+            <div class="field">
+              <label class="mono field__label" for="brief-service">Service</label>
+              <select id="brief-service" class="field__input">
+                <option value="Custom Minecraft plugin (Paper/Bukkit)">Custom Minecraft plugin (Paper/Bukkit)</option>
+                <option value="Server setup and configuration">Server setup and configuration</option>
+                <option value="Website in HTML, CSS and JS">Website in HTML, CSS and JS</option>
+                <option value="Fixes and debugging">Fixes and debugging</option>
+              </select>
+            </div>
+            <div class="field">
+              <label class="mono field__label" for="brief-idea">Describe the idea</label>
+              <textarea id="brief-idea" class="field__input" rows="3" placeholder="Server version, commands, pages, or what needs fixing..."></textarea>
+            </div>
+            <div class="field">
+              <label class="mono field__label" for="brief-deadline">Deadline</label>
+              <input id="brief-deadline" class="field__input" type="text" placeholder="e.g. Next Friday / Flexible">
+            </div>
+            <div class="field">
+              <label class="mono field__label" for="brief-budget">Budget (optional)</label>
+              <input id="brief-budget" class="field__input" type="text" placeholder="Optional">
+            </div>
+          </form>
+
+          <div class="brief-preview">
+            <span class="mono" style="color:var(--ash)">Generated Discord message (nothing is sent or stored)</span>
+            <textarea id="brief-preview" class="brief-preview__text" readonly aria-label="Generated commission message"></textarea>
+            <div>
+              <button type="button" id="brief-copy-open" class="btn btn--primary">Copy and open Discord</button>
+              <p id="brief-feedback" class="mono" style="color:var(--ash);margin-top:0.65rem;" aria-live="polite"></p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer: Aftershock -->
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <img
+        class="footer__logo"
+        src="./assets/logos/hub-horizontal.png"
+        alt="Zevi's Hub"
+        width="473"
+        height="144"
+        decoding="async"
+      >
+      <ul class="footer__links mono">
+        <li><a href="#hero">Hero</a></li>
+        <li><a href="#identity">Identity</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#work">Work</a></li>
+        <li><a href="#stack">Stack</a></li>
+        <li><a href="#process">Process</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <button type="button" id="back-to-top" class="btn btn--ghost">Back to top ↑</button>
+      <div class="footer__legal mono">
+        <span>© <span data-year>2027</span> Zevi / Zevi’s Hub.</span>
+        <span>Not affiliated with Mojang or Microsoft.</span>
+      </div>
+    </div>
+  </footer>
+
+  <div id="reverse-slash" class="reverse-slash" aria-hidden="true"></div>
+
+  <script defer src="./assets/vendor/gsap.min.js"></script>
+  <script defer src="./assets/vendor/ScrollTrigger.min.js"></script>
+  <script defer src="./assets/vendor/SplitText.min.js"></script>
+  <script defer src="./js/data.js"></script>
+  <script defer src="./js/work.js"></script>
+  <script defer src="./js/brief.js"></script>
+  <script defer src="./js/motion.js"></script>
+  <script defer src="./js/main.js"></script>
+</body>
+</html>

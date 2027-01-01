@@ -1,0 +1,165 @@
+/* ==========================================================================
+   RESPONSIVE RULES:
+   320-599px (Phone), 600-899px (Tablet), 900-1439px (Desktop), 1440px+ (Wide)
+   ========================================================================== */
+
+@media (max-width: 1120px) {
+  .work-track {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .process-stations {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .doors {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .door--primary {
+    grid-column: 1 / -1;
+  }
+}
+
+/* Tablet & Phone (<900px): Bottom dock replaces left blade rail */
+@media (max-width: 899px) {
+  :root {
+    --rail-w: 0px;
+  }
+
+  .blade-rail,
+  .progress-crack {
+    display: none;
+  }
+
+  .bottom-dock {
+    display: flex;
+  }
+
+  .top-strip {
+    left: 0;
+  }
+
+  .site-main {
+    padding-left: 0;
+    padding-bottom: var(--dock-h);
+  }
+
+  .site-footer {
+    padding-left: var(--gutter);
+    padding-bottom: calc(2.5rem + var(--dock-h));
+  }
+
+  .hero__mark-wrap {
+    grid-column: 1 / span 7;
+  }
+
+  .hero__copy {
+    grid-column: 1 / -1;
+  }
+
+  .hero__meta {
+    grid-column: 1 / -1;
+    border-left: none;
+    border-top: 1px solid var(--line);
+    padding-left: 0;
+    padding-top: 1.25rem;
+    grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+  }
+
+  .orbit-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .brief-builder {
+    grid-template-columns: 1fr;
+  }
+
+  .dossier__bio {
+    padding-right: clamp(0rem, 16vw, 8.5rem);
+  }
+
+  .dossier__badge {
+    width: 145px;
+    top: -1.5rem;
+  }
+}
+
+/* Phone (320-599px): Single column, marquee stack, compact cuts */
+@media (max-width: 599px) {
+  .top-strip__discord {
+    display: none;
+  }
+
+  .hero__stage {
+    min-height: 220px;
+  }
+
+  .hero__mark-wrap {
+    grid-column: 1 / span 10;
+    padding: 15% 12%;
+  }
+
+  .dossier__slab {
+    transform: none;
+    clip-path: polygon(12px 0, 100% 0, calc(100% - 12px) 100%, 0 100%);
+  }
+
+  .dossier__badge {
+    position: static;
+    margin-bottom: 1rem;
+    width: 132px;
+  }
+
+  .fact-strip {
+    grid-template-columns: 1fr;
+    gap: 0.4rem;
+  }
+
+  .fact-strip--offset {
+    margin-left: 0;
+  }
+
+  .forge-blade__panel {
+    grid-template-columns: 1fr;
+  }
+
+  .forge-blade__cols {
+    grid-template-columns: 1fr;
+  }
+
+  .orbit-stage {
+    display: none;
+  }
+
+  .stack-marquee {
+    display: grid;
+  }
+
+  .stack-marquee__band {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    padding: 0.85rem;
+    background: var(--slab);
+    border: 1px solid var(--line);
+  }
+
+  .work-track,
+  .process-stations,
+  .process-policies,
+  .doors {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Landscape phones: avoid trapping tall hero or pinned heights */
+@media (max-height: 500px) and (orientation: landscape) {
+  .hero {
+    min-height: auto;
+  }
+
+  .hero__stage {
+    min-height: 180px;
+  }
+}

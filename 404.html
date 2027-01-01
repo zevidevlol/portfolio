@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>404 — Sliced Off | Zevi</title>
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/logos/favicon-32.png">
+  <link rel="stylesheet" href="./css/tokens.css">
+  <link rel="stylesheet" href="./css/base.css">
+  <style>
+    .not-found {
+      min-height: 100dvh;
+      display: grid;
+      place-items: center;
+      padding: var(--gutter);
+      text-align: center;
+    }
+    .not-found__box {
+      display: grid;
+      gap: 1.5rem;
+      justify-items: center;
+      max-width: 34rem;
+    }
+    .sliced-z {
+      position: relative;
+      width: 140px;
+      height: 140px;
+      display: grid;
+      place-items: center;
+    }
+    .sliced-z__half {
+      position: absolute;
+      inset: 0;
+      display: grid;
+      place-items: center;
+      font-family: var(--font-display);
+      font-weight: 700;
+      font-size: 7rem;
+      line-height: 1;
+      color: var(--chalk);
+    }
+    .sliced-z__half--top {
+      clip-path: polygon(0 0, 100% 0, 100% 38%, 0 72%);
+      transform: translate(-4px, -4px);
+      animation: driftTop 4s ease-in-out infinite alternate;
+    }
+    .sliced-z__half--bot {
+      clip-path: polygon(0 75%, 100% 41%, 100% 100%, 0 100%);
+      transform: translate(4px, 4px);
+      animation: driftBot 4s ease-in-out infinite alternate;
+    }
+    @keyframes driftTop {
+      from { transform: translate(-4px, -4px); }
+      to { transform: translate(-9px, -7px); }
+    }
+    @keyframes driftBot {
+      from { transform: translate(4px, 4px); }
+      to { transform: translate(9px, 7px); }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .sliced-z__half--top, .sliced-z__half--bot { animation: none; }
+    }
+  </style>
+</head>
+<body>
+  <div class="grain-layer" aria-hidden="true"></div>
+  <main class="not-found">
+    <div class="not-found__box">
+      <div class="sliced-z" aria-hidden="true">
+        <span class="sliced-z__half sliced-z__half--top">Z</span>
+        <span class="sliced-z__half sliced-z__half--bot">Z</span>
+      </div>
+      <span class="mono" style="color:var(--ash)">Error 404</span>
+      <h1 class="display" style="font-size:var(--text-2xl)">This page got sliced off</h1>
+      <a href="./" class="btn btn--primary">Back to home</a>
+    </div>
+  </main>
+</body>
+</html>
