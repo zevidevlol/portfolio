@@ -124,18 +124,6 @@
   </p>
 </div>
 
----
-
-<details>
-  <summary><code>DEV / DEPLOY NOTES</code> — Editing <code>js/data.js</code> &amp; GitHub Pages</summary>
-  <br />
-  <ul>
-    <li>All editable content lives in <code>js/data.js</code> (<code>brand</code>, <code>contact</code>, <code>services</code>, <code>projects</code>, <code>stack</code>, <code>process</code>).</li>
-    <li>Zero build step: plain HTML, CSS, and vanilla JS with self-hosted fonts and GSAP in <code>assets/</code>.</li>
-    <li>GitHub Pages serves directly from <code>main</code> / <code>/ (root)</code> with <code>.nojekyll</code> and relative URLs.</li>
-  </ul>
-</details>
-
 <div align="center">
   <img src="./assets/logos/hub-horizontal.png" alt="Zevi's Hub" width="140" />
   <br />

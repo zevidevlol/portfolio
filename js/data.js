@@ -9,8 +9,7 @@ window.ZEVI.DATA = {
     hubName: "Zevi's Hub",
     roleSummary: "Minecraft plugins, server configuration, and web development",
     availability: "Open for small commissions",
-    // TODO: Set your IANA time zone (e.g., "Europe/London", "America/New_York", "Asia/Karachi")
-    timezone: "UTC",
+    timezone: "Asia/Kolkata",
   },
 
   contact: {
