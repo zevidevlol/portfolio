@@ -146,10 +146,12 @@ window.ZEVI = window.ZEVI || {};
     heroIo.observe(hero);
 
     if (window.matchMedia("(pointer: fine)").matches) {
-      const xTop = gsap.quickTo(topHalf, "x", { duration: 0.4, ease: "power2.out" });
-      const yTop = gsap.quickTo(topHalf, "y", { duration: 0.4, ease: "power2.out" });
-      const xBot = gsap.quickTo(botHalf, "x", { duration: 0.4, ease: "power2.out" });
-      const yBot = gsap.quickTo(botHalf, "y", { duration: 0.4, ease: "power2.out" });
+      const monolith = document.querySelector(".hero__monolith");
+      const xTop = gsap.quickTo(topHalf, "x", { duration: 0.35, ease: "power2.out" });
+      const yTop = gsap.quickTo(topHalf, "y", { duration: 0.35, ease: "power2.out" });
+      const xBot = gsap.quickTo(botHalf, "x", { duration: 0.35, ease: "power2.out" });
+      const yBot = gsap.quickTo(botHalf, "y", { duration: 0.35, ease: "power2.out" });
+      const xMono = monolith ? gsap.quickTo(monolith, "x", { duration: 0.6, ease: "power2.out" }) : null;
 
       hero.addEventListener("pointermove", (e) => {
         if (!isMotionActive()) return;
@@ -160,6 +162,7 @@ window.ZEVI = window.ZEVI || {};
         yTop(ny * 4);
         xBot(-nx * 6);
         yBot(-ny * 4);
+        if (xMono) xMono(-nx * 18);
       });
 
       hero.addEventListener("pointerleave", () => {
@@ -167,6 +170,7 @@ window.ZEVI = window.ZEVI || {};
         yTop(0);
         xBot(0);
         yBot(0);
+        if (xMono) xMono(0);
       });
     }
 

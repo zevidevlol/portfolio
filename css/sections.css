@@ -40,6 +40,16 @@
   height: 8px;
   background-color: var(--chalk);
   flex-shrink: 0;
+  animation: statusPulse 2.2s ease-in-out infinite;
+}
+
+@keyframes statusPulse {
+  0%, 100% { opacity: 1; transform: scale(1); }
+  50% { opacity: 0.3; transform: scale(0.8); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .status-square { animation: none; }
 }
 
 .top-strip__actions {

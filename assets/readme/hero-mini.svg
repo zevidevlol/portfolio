@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 320" width="1100" height="320" role="img" aria-label="Zevi — Plugins, servers and sites. Cut to fit.">
+  <style>
+    .bg { fill: #0b0b0b; }
+    .slab { fill: #131312; stroke: #2c2c2a; stroke-width: 1; }
+    .outline { fill: none; stroke: #2c2c2a; stroke-width: 1.5; font-family: "Chakra Petch", "Segoe UI", sans-serif; font-weight: 700; font-size: 168px; letter-spacing: -4px; }
+    .title { fill: #e7e6e3; font-family: "Chakra Petch", "Segoe UI", sans-serif; font-weight: 700; font-size: 40px; letter-spacing: -0.5px; }
+    .mono { fill: #8a8986; font-family: "JetBrains Mono", Consolas, monospace; font-size: 13px; letter-spacing: 2px; text-transform: uppercase; }
+    .bone { fill: #d3d2ce; font-family: "Instrument Sans", "Segoe UI", sans-serif; font-size: 17px; }
+    .slash { stroke: #e7e6e3; stroke-width: 2; stroke-dasharray: 420; stroke-dashoffset: 420; animation: cutDraw 1.8s ease-out forwards, cutPulse 6s ease-in-out 2s infinite; }
+    .pulse { fill: #e7e6e3; animation: blink 2.2s ease-in-out infinite; }
+    @keyframes cutDraw { to { stroke-dashoffset: 0; } }
+    @keyframes cutPulse { 0%, 100% { opacity: 0.9; } 50% { opacity: 0.25; } }
+    @keyframes blink { 0%, 100% { opacity: 1; } 50% { opacity: 0.25; } }
+  </style>
+  <rect class="bg" width="1100" height="320" />
+  <rect class="slab" x="24" y="24" width="1052" height="272" />
+  <line x1="24" y1="64" x2="1076" y2="64" stroke="#2c2c2a" stroke-width="1" />
+  <rect class="pulse" x="48" y="40" width="8" height="8" />
+  <text class="mono" x="68" y="49">ZEVI // ZEVI'S HUB — OPEN FOR SMALL COMMISSIONS</text>
+  <text class="mono" x="1032" y="49" text-anchor="end">01 — 07</text>
+
+  <!-- Monolith outline -->
+  <text class="outline" x="700" y="245">ZEVI</text>
+
+  <!-- -25deg diagonal slash -->
+  <line class="slash" x1="590" y1="296" x2="760" y2="24" />
+
+  <!-- Hero copy -->
+  <text class="title" x="48" y="138">PLUGINS, SERVERS</text>
+  <text class="title" x="48" y="182">AND SITES. CUT TO FIT.</text>
+  <text class="bone" x="48" y="222">Freelance Paper/Bukkit plugins, server configuration, and static web.</text>
+  <text class="mono" x="48" y="264">DISCORD  ·  GITHUB  ·  PAPER / BUKKIT  ·  HTML / CSS / JS</text>
+</svg>

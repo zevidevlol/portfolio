@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 28" width="1100" height="28" role="img" aria-hidden="true">
+  <style>
+    .line { stroke: #2c2c2a; stroke-width: 1.5; fill: none; }
+    .cut { stroke: #e7e6e3; stroke-width: 2; fill: none; }
+  </style>
+  <path class="line" d="M0 14 L500 14" />
+  <path class="cut" d="M500 14 L530 2 L550 26 L580 14" />
+  <path class="line" d="M580 14 L1100 14" />
+</svg>
