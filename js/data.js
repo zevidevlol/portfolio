@@ -95,8 +95,8 @@ window.ZEVI.DATA = {
       },
     },
     {
-      slug: "string-client",
-      title: "String Client",
+      slug: "strata-client",
+      title: "Strata Client",
       type: "Web Spec",
       status: "Concept",
       confirm: false,
@@ -137,17 +137,17 @@ window.ZEVI.DATA = {
     {
       name: "HTML",
       usage: "Semantic markup, accessible landmarks, native dialogs, and zero-framework static pages.",
-      projects: ["String Client", "Everlynx AI", "Zevi Portfolio"],
+      projects: ["Strata Client", "Everlynx AI", "Zevi Portfolio"],
     },
     {
       name: "CSS",
       usage: "Custom properties, fluid typography, CSS Grid, and sharp clip-path geometry without frameworks.",
-      projects: ["String Client", "Everlynx AI", "Zevi Portfolio"],
+      projects: ["Strata Client", "Everlynx AI", "Zevi Portfolio"],
     },
     {
       name: "JavaScript",
       usage: "Vanilla ES/DOM scripting for interactive UI, local brief assembly, and progressive enhancement.",
-      projects: ["String Client", "Everlynx AI", "Zevi Portfolio"],
+      projects: ["Strata Client", "Everlynx AI", "Zevi Portfolio"],
     },
     {
       name: "YAML",

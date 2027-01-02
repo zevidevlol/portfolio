@@ -74,7 +74,7 @@
 | :--- | :--- | :--- | :--- |
 | **PetBloom** | `Paper / Bukkit` | `IN DEVELOPMENT` | Modular Maven Java pet plugin with 4-zone mob progression, geometric health/reward scaling, item lore stats, and unified legacy + MiniMessage text handling. |
 | **Everlynx AI** | `Small LLM / Web` | `RELEASED` | Built around a custom small LLM model trained for over 2 years—fast, focused inference without external AI APIs. |
-| **String Client** | `Web Spec` | `CONCEPT` | Dark monochrome Minecraft client website spec with feature breakdowns, release changelogs, and versioned download tracking. |
+| **Strata Client** | `Web Spec` | `CONCEPT` | Dark monochrome Minecraft client website spec with feature breakdowns, release changelogs, and versioned download tracking. |
 
 <img src="./assets/readme/divider-cut.svg" alt="" width="100%" />
 
